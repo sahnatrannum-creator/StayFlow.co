@@ -1,0 +1,7 @@
+{
+  "name": "Versus - Social Image Voting",
+  "description": "A high-fidelity social platform for creating visual polls, voting on images, and connecting with friends. Features AI-powered photo analysis and critiques.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
